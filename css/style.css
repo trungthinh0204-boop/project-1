@@ -1,0 +1,1163 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.6rem;
+  font-family: 'Inter', sans-serif;
+  background-color: #141414;
+  color: #ffffff;
+}
+
+/* Common */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.content {
+  width: 1100px;
+  max-width: calc(100% - 48px); /* Giúp không bị dính sát viền khi thu nhỏ trình duyệt */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Header */
+.header {
+  background-color: #141414;
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #262626;
+}
+
+.banner-action {
+  text-align: center;
+  color: rgba(152, 152, 154, 1);
+  font-size: 1.4rem;
+  padding: 20px 24px;
+  transition: color 0.2s ease;
+}
+
+.banner-action:hover {
+  color: #ffffff;
+}
+
+/* Thanh Navbar tràn viền */
+.navbar-wrap {
+  background-color: #1a1a1a;
+  border-bottom: 1px solid #262626;
+  padding: 20px 0;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+}
+
+/* Đẩy menu ra chính giữa */
+.navbar ul {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-left: auto;
+}
+
+.navbar ul a {
+  font-weight: 500;
+  font-size: 1.6rem;
+  color: #7e7e81;
+  padding: 14px 24px;
+  display: inline-block;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+/* Trạng thái đang chọn & hover */
+.navbar ul a.active,
+.navbar ul a:hover {
+  background-color: #141414;
+  color: #ffffff;
+  border-color: #262626;
+}
+
+/* Đẩy nút Contact Us sát sang phải */
+.navbar .action {
+  margin-left: auto;
+}
+
+.btn {
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: rgba(20, 20, 20, 1);
+  border-radius: 8px;
+  min-width: 98px;
+  background-color: rgba(255, 209, 26, 1);
+  display: inline-block;
+  text-align: center;
+  padding: 14px 20px;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #e6bc17;
+}
+
+/* === Hero == */
+ .hero {
+  padding: 0px 0;
+  color: #ffffff;
+  background-color: #141414;
+ }
+ /* Chia 2 cột trái và phải */
+.hero-top {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #262626;
+  align-items: stretch;
+  padding-bottom: 0px;
+  margin-bottom: 0px;
+  
+}
+/* Cột trái */
+.hero-left {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-left: 60px
+  marin-right 50px;
+}
+
+.hero-subtitle {
+  color: rgba(102, 102, 102, 1);
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+.hero-title { 
+  font-weight: 500;
+  font-size: 4.8rem;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  margin-top: 30px;
+  color: rgba(255, 255, 255, 1);
+}
+
+.hero-desc {
+  font-weight: 400;
+  font-size: 1.4rem;
+  max-width: 650px;
+  margin-bottom: 100px;
+  color: rgba(126, 126, 129, 1);
+
+}
+/* Nhóm 3 ô thống kê  */
+.hero-stats {
+  display: flex;
+  gap: 30px;
+  border: 1px solid #262626;
+  margin-top: 40px;
+  gap: 50px;
+}
+
+.stat-item {
+  flex: 1;
+  padding: 50px 50px 50px 0px;
+  border-right: 1px solid rgba(38, 38, 38, 1);
+}
+
+.stat-item h3{
+  color: rgba(255, 255, 255, 1);
+  font-size: 2em;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.stat-item h3 span {
+  color: rgba(255, 209, 26, 1);
+}
+
+.stat-item p {
+ color: rgba(152, 152, 154, 1);
+ font-size: 1.4rem;
+}
+
+/* --- CỘT PHẢI --- */
+.hero-right {
+  flex: 0.8;
+  background-image: url('/assets/img/Abstract\ Design.png');
+  background-repeat: no-repeat;
+  background-position: top right;
+  background-size: cover;
+
+  border-left: 1px solid #1a1a1a;
+  padding: 40px;
+  border-radius: 0 12px 12px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+
+}
+
+.hero-right-title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 30x;
+  margin-top: 14px;
+
+}
+
+.hero-right-desc {
+  color: rgba(152, 152, 154, 1);
+  font-style: 1.4em;
+  margin-bottom: 14px;
+  margin-top: 30px;
+  line-height: 1.5;
+}
+
+.btn-outline {
+  color: rgba(152, 152, 154, 1);
+}
+
+.btn-outline span {
+  color: rgba(255, 209, 26, 1);
+}
+/* Khung tổng thể 3 thẻ tính năng */
+.hero-bottom {
+  display: flex;
+  gap: 0;                      /* Bỏ khoảng hở gap để các thẻ sát nhau qua đường viền */
+  border: 1px solid #262626;   /* Khung viền bao quanh toàn bộ cụm tính năng */
+  overflow: hidden;            /* Giúp bo góc ôm trọn các thẻ con bên trong */
+}
+
+/* Từng thẻ tính năng */
+.feature-card {
+  flex: 1;                     /* Chia đều 3 ô rộng bằng nhau */
+  padding: 40px 80PX ;               /* Khoảng đệm bên trong */
+  border-right: 1px solid #262626; /* Đường kẻ dọc ngăn cách giữa các ô */
+  transition: border-color 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Xóa đường viền phải ở thẻ cuối cùng */
+.feature-card:last-child {
+  border-right: none;
+}
+
+.feature-card:hover {
+  border-color: #ffd11a;       /* Hiệu ứng sáng viền vàng khi rê chuột */
+}
+
+.feature-icon {
+  height: 48px;
+  width: 48px;
+  margin-bottom: 24px;
+}
+
+.feature-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.feature-row h4 {
+  color: rgba(255, 255, 255, 1);
+  margin-bottom: 4px;
+  font-size: 1.8rem;           
+  font-weight: 600;
+}
+
+.feature-row span {
+  font-size: 1.3rem;
+  color: rgba(126, 126, 129, 1);
+}
+
+/* Nút mũi tên tròn góc phải */
+.btn-circle {
+  width: 36px;
+  height: 36px;
+  background-color: #141414;
+  border: 1px solid #262626;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #141414;
+  background-color: rgba(255, 209, 26, 1);
+  font-size: 1.4rem;
+}
+
+.feature-note {
+  font-size: 1.3rem;
+  color: #7e7e81;
+}
+
+/* ==== khung bọc toàn section Features == */
+.section-blog {
+  padding: 0px 0px;
+  border-top: 1px solid #262626;
+}
+
+
+.section-header {
+  margin-bottom: 0px;
+  background-color: rgba(26, 26, 26, 1);
+  padding: 60px ;
+  border-bottom: #262626;
+  
+}
+
+.section-tag {
+  padding : 6px 10px;
+  background-color: rgba(51, 51, 51, 1);
+  display: inline-block;
+  border-radius: 4px;
+  font-weight: 500;
+  font-style: 1.6rem;
+
+}
+
+.section-heading {
+  margin-top: 16px;
+  font-size: 4.8rem;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.03rem;
+  
+}
+
+
+/* Chia 2 cột trái phải */
+.blog-row {
+  display: flex;
+  align-items : stretch;
+  border-bottom: 1px solid #262626;
+  
+}
+
+/* cột trái */
+.blog-left {
+  flex: 0.38;
+  display: flex;
+  padding: 60px 40px 60px 0;
+  flex-direction: column;
+  justify-content: center;
+
+}
+.blog-icon {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 30px;
+}
+
+.blog-title {
+  font-size: 2.8rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+  line-height: 1.3;
+}
+
+.blog-desc {
+  color: rgba(152, 152, 154, 1);
+  font-size: 1.5rem;
+  line-height: 1.5;
+}
+
+/* cột phải 4 lưới  */
+.blog-right {
+  flex: 0.62;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-left: 1px solid #262626;
+  padding: 50px 0 50px 50px;
+  gap: 24px;
+}
+
+/* Từng thẻ trong lưới */
+
+.blog-card {
+  background-color: rgba(26, 26, 26, 1);
+  border : 1px solid rgba(38, 38, 38, 1);
+  border-radius: 12px;
+  padding: 30px;
+  display : flex;
+  flex-direction: column;
+  gap : 16px;
+  transition: border-color 0.3s ease;
+}
+
+.blog-card:hover {
+  border-color: #ffd11a;
+}
+
+.blog-card h4 {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.blog-card p {
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: rgba(152, 152, 154, 1);
+}
+
+/* =====kết thúc phần này======= */
+
+/* IN-DEPTH BLOGS SECTION */
+
+.section-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+/* Nút view all */
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: rgba(20, 20, 20, 1);
+  border: 1px solid rgba(38, 38, 38, 1);
+  font-weight: 500;
+  color: rgba(152, 152, 154, 1);
+  font-size:  1.8rem;
+  padding: 18px 24px;
+  transition: border-color 0.3s ease;
+}
+.btn-secondary:hover {
+  border-color: #ffd11a;
+}
+
+.btn-secondary span {
+  color: #ffd11a;
+}
+
+/* Thanh chứa các danh mục */
+.tabs-wrap {
+  padding: 30px 0;
+}
+
+.tabs-container {
+  display : flex;
+  gap: 12px;
+  flex-wrap: wrap     /* Giúp tự động xuống hàng nếu màn hình nhỏ */         
+}
+
+/* Từng thư mục */
+.tab-item {
+  color: rgba(152, 152, 154, 1);
+  border: 1px solid rgba(38, 38, 38, 1);
+  border-radius: px;
+  padding : 16px 24px;
+  font-size: 1.5rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Trạng thái hover và active của tabs */
+.tab-item:hover,
+.tab-item active {
+  background-color: rgba(26, 26, 26, 1);
+  border: 1px solid rgba(38, 38, 38, 1);
+}
+
+/* IN-DEPTH BLOG LIST SECTION */
+.blog-list-section {
+
+}
+
+.blog-post-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 80px 0;
+  border-bottom: 1px solid rgba(38, 38, 38, 1);
+  border-top: 1px solid rgba(38, 38, 38, 1);
+}
+/* cột trái thông tin tác giả */
+.blog-author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 0.3;
+}
+
+.author-avatar {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.author-infor h3{
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.author-infor p {
+  font-size: 1.4rem;
+  color: rgba(152, 152, 154, 1);
+}
+
+/* cột phải nội dung chính */ 
+.blog-main-content {
+  flex: 0.7;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-date {
+  color: rgba(152, 152, 154, 1);
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+}
+
+.blog-post-title {
+  font-size: 2.4rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+  line-height: 1.3;
+}
+
+.blog-post-desc {
+  font-size: 1.5rem;
+  color: rgba(152, 152, 154, 1);
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Footer của bài blog (Thống kê + Nút View Blog) */
+.blog-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.blog-stats {
+  display: flex;
+  gap: 12px;
+}
+
+.stat-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgba(26, 26, 26, 1);
+  color: rgba(152, 152, 154, 1);
+  border: 1px solid rgba(38, 38, 38, 1);
+  border-radius: 12px;
+  padding: 8px 16px;
+}
+
+stat-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* nút bên phải  */
+
+.btn-view-blog {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(38, 38, 38, 1);
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 1.4rem;
+  font-weight: 500;
+  transition: border-color 0.3s ease;
+}
+
+.btn-view-blog span {
+  color: rgba(255, 209, 26, 1);
+}
+
+.btn-view-blog:hover {
+  border-color: #ffd11a;
+}
+
+/* xong  */
+
+
+/* Phần ebook và whitepaper */
+
+.resources-section {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.resources-box {
+  display: flex;
+  gap: 50px;
+  align-items: flex-start;
+  border-radius: 1px solid rgba(38, 38, 38, 1);
+}
+
+/* cột trái */
+.resources-left {
+  flex: 0.35;
+  display: flex;
+  flex-direction : column;
+  justify-content: space-between;
+  padding: 60px;
+}
+
+/* icon */
+.resources-icon {
+width: 60px;
+height: 64px;
+margin-bottom: 24px;
+}
+
+.resources-title {
+  font-weight: 600;
+  font-size: 3.2rem;
+  margin-bottom: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.03em;
+}
+
+.resources-desc {
+  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 1.5;
+  letter-spacing: -0.03em;
+  color: rgba(152, 152, 154, 1);
+  margin-bottom: 16px;
+}
+
+/* Primary Button */
+.btn-primary {
+  display: inline-flex;
+  justify-content: space-between;
+  gap: 10px;
+  background-color: rgba(26, 26, 26, 1);
+  color: rgba(152, 152, 154, 1);
+  border: 1px solid rgba(38, 38, 38, 1);
+  border-radius: 8px;
+  padding: 18px 24px;
+  font-weight: 600;
+  font-size: 1.5rem;
+  width: fit-content;
+  margin-bottom: 40px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  border: rgba(255, 209, 26, 1);
+}
+
+.btn-primary span{
+  color: rgba(255, 209, 26, 1);
+}
+
+/* Khung hiển thị người dùng */
+.resources-usesr {
+  padding: 20px 24px;
+  background-color: rgba(26, 26, 26, 1);
+  border: 1px solid rgba(38, 38, 38, 1);
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+}
+
+.resources-users-infor {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.resources-usesr .label {
+  color: rgba(152, 152, 154, 1);
+  font-size: 1.8rem;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.resources-usesr strong {
+  font-weight: 600;
+  font-size: 2.4rem;
+  white-space: nowrap;
+
+}
+
+.resources-avatar {
+ display: flex;
+ align-items: center;
+}
+
+.resources-avatar img {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* cột phải */ 
+.resources-right {
+  flex: 0.65;
+}
+/* Khung bọc bên phải */
+.resources-card-top {
+  display: flex;
+  flex-direction: column;
+  padding: 80px;
+  padding-left: 80px;
+  border-radius: 12px;
+  border: 1px solid rgba(38, 38, 38, 1);
+  gap: 24px;
+}
+
+.resources-tag-note {
+  display: flex;
+  justify-content: space-between;/* Đẩy tag sang trái, đoạn note sang phải */
+  align-items: flex-start;
+  gap: 20px;
+  width: 100%;
+}
+
+.resources-tag {
+  font-size: 2.2rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+
+}
+.resources-note {
+  font-size: 1.4rem;
+  color: rgba(152, 152, 154, 1);
+  line-height: 1.5;
+  max-width: 520px;
+  width: 55%;
+
+}
+
+.resources-image-wrap img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+/* ==========================================
+   2. HÌNH ẢNH PREVIEW
+   ========================================== */
+.resources-image-wrap {
+  width: 100%;
+}
+
+.resources-image-wrap img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ==========================================
+   3. LƯỚI 2 Ô THÔNG TIN (SUB-GRID)
+   ========================================== */
+.resources-sub-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr; /* Ô trái chiếm 1 phần, ô phải chiếm 2 phần */
+  gap: 20px;
+}
+
+.sub-card {
+  background-color: rgba(26, 26, 26, 1); /* Nền xám đậm cho ô con */
+  border: 1px solid rgba(38, 38, 38, 1);
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+}
+
+.sub-label {
+  font-size: 1.2rem;
+  color: rgba(152, 152, 154, 1);
+}
+
+.sub-card strong {
+  font-size: 1.5rem;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+/* Ô sub-card thứ 2: Chứa chữ Format và nút Preview ngang nhau */
+.sub-card-flex {
+  display: flex;
+  flex-direction: row;          /* Sắp xếp thành hàng ngang */
+  justify-content: space-between; /* Đẩy chữ sang trái, nút Preview sang phải */
+  align-items: center;
+}
+
+/* Nút Preview nhỏ */
+.btn-preview {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgba(20, 20, 20, 1);
+  border: 1px solid rgba(38, 38, 38, 1);
+  border-radius: 8px;
+  padding: 8px 14px;
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: 500;
+  transition: border-color 0.3s ease;
+  flex-shrink: 0;
+}
+
+.btn-preview:hover {
+  border-color: #ffd11a;
+}
+
+/* ==========================================
+   4. THÔNG TIN TÁC GIẢ DƯỚI CÙNG
+   ========================================== */
+.resource-card-footer-right {
+  padding-top: 15px;
+  border-top: 1px solid rgba(38, 38, 38, 1); /* Đường kẻ phân cách tinh tế */
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+
+.resource-card-footer-right strong {
+  font-size: 1.3rem;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+
+/* ==========================================
+   TESTIMONIALS SECTION (Real Words from Real Readers)
+   ========================================== */
+
+.testimonials-wraps {
+  padding: 80px 0;
+  background-color: #141414; /* Màu nền tối chủ đạo */
+}
+
+/* Lưới chứa 6 thẻ card: Chia thành 3 cột đều nhau, khoảng cách 30px */
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 cột bằng nhau */
+  gap: 30px;                             /* Khoảng cách giữa các card (cả hàng lẫn cột) */
+}
+
+/* Thẻ card đánh giá từng cá nhân */
+.testimonial-card {
+  background-color: rgba(20, 20, 20, 1); /* Màu nền khung tối */
+  border: 1px solid rgba(38, 38, 38, 1); /* Viền khung mỏng */
+  border-radius: 12px;                    /* Bo góc card */
+  padding: 40px 30px 30px 30px;           /* Khoảng đệm lọt lòng */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Cụm thông tin tác giả (Avatar nằm bên trái, Tên & Địa điểm bên phải) */
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 14px;                              /* Khoảng cách giữa avatar và chữ */
+  margin-bottom: 30px;                    /* Đẩy phần khung quote bên dưới xuống một chút */
+}
+
+.reader-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.reader-infor h4 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.reader-infor span {
+  font-size: 1.3rem;
+  color: rgba(152, 152, 154, 1);          
+}
+
+/* Khung chứa nội dung đánh giá (Quote box) */
+.testimonial-quote-box {
+  background-color: rgba(26, 26, 26, 1);
+  border: 1px solid rgba(38, 38, 38, 1); 
+  border-radius: 10px;
+  padding: 30px 24px 24px 24px;
+  position: relative;                     
+  margin-top: 10px;
+}
+
+/* Hiệu ứng 5 ngôi sao đè lên viền trên của khung quote */
+.stars-badge {
+  position: absolute;                     
+  top: -12px;                            
+  left: 24px;                            
+  background-color: rgba(26, 26, 26, 1); 
+}
+
+.stars-badge img {
+  height: 16px;                           /* Kích thước icon 5 sao */
+  width: auto;
+  display: block;
+}
+
+/* Đoạn văn bản nội dung đánh giá */
+.quote-text p {
+  font-size: 1.4rem;
+  color: rgba(204, 204, 204, 1);          /* Màu chữ nội dung sáng rõ, dễ đọc */
+  line-height: 1.6;
+}
+/*  xong  */
+ /* Phần revolution */
+
+ .revolution-section {
+  padding: 80px 0px;
+  width: 100%;
+  border: 1px solid Dark/15;
+  background-color: rgba(26, 26, 26, 1);
+  gap: 100px;
+ }
+
+ .revolution-box {
+  
+  border: 1px solid Dark/15;
+  display: flex;
+  flex-direction: column;
+  padding: 80px;
+  gap: 60px;
+
+ }
+
+ /* Tầng trên */
+ .revolution-top {
+  display: flex;
+  align-items: flex-start;                /* Căn các phần tử về phía trên */
+  gap: 40px;
+ }
+
+ .revolution-logo img {
+  width: 150px;                            /* Kích thước logo vừa vặn */
+  height: 150;
+  object-fit: contain;
+}
+
+.revolutin-desc {
+  font-weight: 400;
+  font-size: 1.8rem;
+  line-height: 1.5;
+  color: rgba(126, 126, 129, 1);
+  max-width: 1100px;
+}
+
+/* 3 thẻ bên dưới */
+/* .revolution-card-box {
+  background-color: rgba(20, 20, 20, 1);
+  border: 1px solid rgba(38, 38, 38, 1);  
+  padding: 30px khó quá bó tay
+} */
+
+.revolution-card-grid {
+  display : grid;
+  grid-template-columns: repeat(3, 1fr);  /* Chia thành 3 cột bằng nhau tuyệt đối */
+  gap: 30px;
+ 
+}
+
+/* Định dạng từng thẻ card nhỏ bên dưới */
+.rev-card {
+   background-color: rgba(26, 26, 26, 1);
+   border: 1px solid rgba(38, 38, 38, 1);
+   border-radius: 12px;
+   padding: 40px;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+
+}
+
+.rev-card-top {
+  display: flex;
+  justify-content: space-center;
+  align-items: center;  
+  
+}
+
+.rev-card h3 {
+  font-weight: 600;
+  font-size: 2.2rem;
+}
+
+.rev-card p {
+  font-weight: 400;
+  font-size: 1.8rem;
+  color: rgba(152, 152, 154, 1);
+}
+
+/* ======FOOTER SECTION === */
+.footer {
+  background-color: #141414; /* Nền tối đồng bộ toàn trang */
+  width: 100%;
+  border-top: 1px solid rgba(38, 38, 38, 1); /* Đường viền ngăn cách với section trên */
+}
+
+/* 1. TẦNG TRÊN: Lưới 5 cột */
+.footer-top {
+  padding: 80px 0;
+  display: grid;
+  /* 4 cột đầu chia đều 1fr, cột thứ 5 (Resources) rộng hơn chút để chứa nút bấm */
+  grid-template-columns: repeat(4, 1fr) 1.2fr;
+  gap: 40px;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 32px; /* Khoảng cách giữa tiêu đề cột và danh sách link bên dưới */
+}
+
+.footer-heading {
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+/* Danh sách link trong 4 cột đầu */
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.footer-links li {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Khoảng cách giữa chữ và nhãn New */
+}
+
+.footer-links a {
+  font-size: 1.5rem;
+  color: rgba(102, 102, 102, 1); /* Màu xám tối tinh tế giống Figma */
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+/* Nhãn "New" nhỏ bên cạnh link */
+.badge-new {
+  background-color: rgba(26, 26, 26, 1);
+  border: 1px solid rgba(38, 38, 38, 1);
+  border-radius: 6px;
+  padding: 3px 8px;
+  font-size: 1.2rem;
+  color: #ffffff;
+  font-weight: 400;
+}
+
+/* Các nút bấm ở cột 5 (Resources) */
+.footer-resource-btns {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Để độ rộng nút tự co vừa khít với chữ bên trong */
+  gap: 16px;
+}
+
+.footer-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: rgba(20, 20, 20, 1);
+  border: 1px solid rgba(38, 38, 38, 1);
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 1.4rem;
+  color: rgba(152, 152, 154, 1);
+  transition: all 0.2s ease;
+}
+
+.footer-btn span {
+  color: #ffd11a; /* Mũi tên màu vàng đặc trưng */
+  font-size: 1.6rem;
+}
+
+.footer-btn:hover {
+  border-color: #ffd11a;
+  color: #ffffff;
+}
+
+/* 2. TẦNG DƯỚI: Bản quyền & Mạng xã hội */
+.footer-bottom {
+  padding: 40px 0;
+  border-top: 1px solid rgba(38, 38, 38, 1); /* Đường kẻ ngang ngăn cách 2 tầng */
+  display: flex;
+  justify-content: space-between; /* Chia đều 3 cụm: Trái - Giữa - Phải */
+  align-items: center;
+}
+
+/* Cụm trái: Terms & Privacy */
+.footer-legal {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.4rem;
+  color: rgba(102, 102, 102, 1);
+}
+
+.footer-legal a {
+  color: inherit;
+  transition: color 0.2s ease;
+}
+
+.footer-legal a:hover {
+  color: #ffffff;
+}
+
+.footer-legal .divider {
+  color: rgba(38, 38, 38, 1);
+}
+
+/* Cụm giữa: 3 icon mạng xã hội */
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-socials a img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.footer-socials a:hover img {
+  transform: translateY(-2px);
+  opacity: 0.8;
+}
+
+/* Cụm phải: Copyright */
+.footer-copyright {
+  font-size: 1.4rem;
+  color: rgba(102, 102, 102, 1);
+}
